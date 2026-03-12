@@ -1,0 +1,96 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v1.0.0.json",
+  "name": "Paper Pastel Midnight",
+  "author": "Stanislav",
+  "themes": [
+    {
+      "name": "Paper Pastel Midnight",
+      "appearance": "dark",
+      "style": {
+        "background": "#2E323D",
+        "surface.background": "#2E323D",
+
+        "editor.background": "#2E323D",
+        "editor.foreground": "#D8D9E0",
+
+        "editor.gutter.background": "#2E323D",
+        "editor.gutter.border": "#2E323D",
+
+        "editor.line_number": "#7C818F",
+        "editor.active_line_number": "#FFFFFF",
+
+        "editor.active_line.background": "#383D49",
+
+        "editor.cursor": "#ECEFF6",
+
+        "editor.selection.background": "#4C5470",
+
+        "editor.bracket_match.background": "#3C4250",
+        "editor.bracket_match.border": "#5F6576",
+
+        "search.match_background": "#5F6576",
+
+        "border": "#464B59",
+        "border.variant": "#464B59",
+
+        "panel.background": "#2E323D",
+
+        "tab.active_background": "#2E323D",
+        "tab.inactive_background": "#383D49",
+
+        "status_bar.background": "#383D49",
+
+        "title_bar.background": "#262A33",
+        "title_bar.inactive_background": "#22262E",
+
+        "text": "#D8D9E0",
+        "text.muted": "#9A9EAA",
+
+        "scrollbar_thumb.background": "#505563",
+
+        "terminal.background": "#2E323D",
+        "terminal.foreground": "#D8D9E0",
+
+        "error": "#F07178",
+        "warning": "#E6B450",
+        "info": "#6FB7C1",
+        "hint": "#A6B3AA",
+
+        "created": "#8FC18F",
+        "created.background": "#3F4F44",
+
+        "modified": "#6FB7C1",
+        "modified.background": "#3E5156",
+
+        "deleted": "#E07A7A",
+        "deleted.background": "#4E3F42",
+
+        "conflict": "#D1A1B1",
+        "conflict.background": "#4A3F46",
+
+        "syntax": {
+          "keyword": { "color": "#6FB7C1", "font_weight": 600 },
+          "function": { "color": "#7FA6C6" },
+          "type": { "color": "#8FAF8B" },
+          "constructor": { "color": "#8FAF8B" },
+          "property": { "color": "#8FAF8B" },
+          "attribute": { "color": "#8FAF8B" },
+
+          "string": { "color": "#D39A7A" },
+          "string.escape": { "color": "#E6B450" },
+
+          "number": { "color": "#C18A6F" },
+
+          "constant": { "color": "#A593C9" },
+
+          "operator": { "color": "#B0B3BB" },
+
+          "comment": {
+            "color": "#9A9EAA",
+            "font_style": "italic"
+          }
+        }
+      }
+    }
+  ]
+}

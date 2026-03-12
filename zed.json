@@ -1,0 +1,8 @@
+{
+  "name": "paper-pastel-theme",
+  "display_name": "Paper Pastel Theme Pack",
+  "description": "Soft pastel theme pack for Zed with light and dark variants designed for long coding sessions.",
+  "author": "Stanislav",
+  "repository": "https://github.com/stanislav/paper-pastel-theme",
+  "themes": ["themes/paper-pastel-lite.json", "themes/paper-pastel-dark.json", "themes/paper-pastel-midnight.json"]
+}
